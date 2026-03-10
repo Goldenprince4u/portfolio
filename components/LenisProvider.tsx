@@ -19,7 +19,7 @@ export default function LenisProvider({ children }: { children: React.ReactNode 
       options={{
         lerp: 0.08,           // smoothness (higher = slower/more momentum)
         smoothWheel: true,
-        smoothTouch: false,   // keep native touch on mobile
+        touchMultiplier: 2,   // touch scrolling multiplier
         wheelMultiplier: 0.9,
       }}
       className="lenis"
